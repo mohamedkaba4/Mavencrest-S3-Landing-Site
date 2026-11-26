@@ -900,14 +900,29 @@ body.lightbox-open {
 <div class="pcard-title">AKS Microservices Platform<span class="ip-tag">🚧 In Progress</span></div>
 <p class="pcard-desc">An Azure Kubernetes Service (AKS) platform hosting Bank of Anthos microservices, 
   provisioned with Terraform and deployed through Argo CD. The platform integrates Grafana,
- Prometheus, Loki, and Tempo for metrics, logs, traces, and alerting, combining Azure networking,
-    workload identity, and centralized observability to support reliable microservices operations and troubleshooting.</p>
+ Prometheus, Loki, and Tempo for metrics, logs, traces, and alerting, combining AZ networking, and
+    workload identity to support reliable microservices operations.</p>
 <div aria-hidden="true" aria-label="Kubernetes infrastructure architecture placeholder" class="pcard-architecture-thumb" data-zoom-src="assets/underConstruction.png" data-zoom-title="Kubernetes Infrastructure Platform 🚧 In Progress" 
 role="button" tabindex="0"><img alt="Kubernetes infrastructure architecture coming soon" src="assets/underConstruction.png"/></div>
 <div class="pcard-stack"><span class="stack-pill">Kubernetes</span><span class="stack-pill">Linux VMs</span><span class="stack-pill">AKS Migration</span><span class="stack-pill">On-Premises</span><span class="stack-pill">Docker</span></div>
 <div class="pcard-actions"><span class="btn btn-ghost" style="pointer-events:none;opacity:.65;">Architecture Coming Soon</span>
 </div>
-</div><div aria-label="Open disaster recovery project architecture" class="proj-card" data-cat="cloud" onclick="openProject('disaster-recovery');" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProject('disaster-recovery');}" role="link" tabindex="0"><div class="pcard-cat">DRaaS / BaaS</div><div class="pcard-title">Disaster Recovery <span class="ip-tag">🟢 Production-ready</span></div><p class="pcard-desc">Disaster recovery orchestration for the Mavencrest Azure container platform.
+</div>
+<div class="proj-card" data-cat="homelab">
+<div class="pcard-cat">Platform Engineering</div>
+<div class="pcard-title">K8s-Hybrid-Cloud<span class="ip-tag">🟢 Production-ready</span></div>
+<p class="pcard-desc">A centralized Kubernetes platform connecting on-premises and cloud-based Kubernetes 
+  clusters with Azure Arc, unifying application deployment, infrastructure management, and observability. Designed to enable governance, consistent workload orchestration, GitOps automation, supporting scalability, and resiliency.</p>
+<div aria-label="Zoom architecture diagram" class="pcard-architecture-thumb" data-zoom-src="assets/k8-nexus.png" data-zoom-title="K8s-Hybrid-Cloud 🚧 In Progress" role="button" tabindex="0">
+<img alt="K8s-Hybrid-Cloud architecture connecting on-prem kubeadm and Azure AKS" src="assets/k8-nexus.png"/>
+</div>
+<div class="pcard-stack">
+<span class="stack-pill">Kubernetes</span><span class="stack-pill">AKS</span><span class="stack-pill">kubeadm</span><span class="stack-pill">Argo CD</span><span class="stack-pill">Terraform</span><span class="stack-pill">Azure Arc</span>
+</div>
+<div class="pcard-actions"><span class="btn btn-ghost" style="pointer-events:none;opacity:.65;">Architecture Coming Soon</span>
+</div>
+</div>
+<div aria-label="Open disaster recovery project architecture" class="proj-card" data-cat="cloud" onclick="openProject('disaster-recovery');" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProject('disaster-recovery');}" role="link" tabindex="0"><div class="pcard-cat">DRaaS / BaaS</div><div class="pcard-title">Disaster Recovery <span class="ip-tag">🟢 Production-ready</span></div><p class="pcard-desc">Disaster recovery orchestration for the Mavencrest Azure container platform.
 This repository handles a full recovery using two repositories as its source of truth:
  MavencrestAzure — Terraform IaC
   E-commerce - Application source and Docker images. DR orchestration pipeline runs depending on level of failure detected.</p><div aria-label="Zoom architecture diagram" class="pcard-architecture-thumb" data-zoom-src="assets/disasterrecovery.png" data-zoom-title="Disaster Recovery 🟢 Production-ready" role="button" tabindex="0">
@@ -916,17 +931,6 @@ This repository handles a full recovery using two repositories as its source of 
 <span class="stack-pill">Azure Site Recovery</span><span class="stack-pill">Azure Backup</span><span class="stack-pill">Recovery Vault</span><span class="stack-pill">Terraform</span>
 </div><div class="pcard-actions"><a class="btn btn-ghost" href="#project-disaster-recovery" onclick="event.stopPropagation();openProject('disaster-recovery');return false;" style="border-color:#3B82F6;color:#3B82F6;">Architecture</a>
 <a class="btn" href="https://github.com/mohamedkaba4/Mavencrest-Disaster-Recovery" onclick="event.stopPropagation();" target="_blank">GitHub →</a>
-</div></div>
-<div aria-label="Open finops platform project architecture" class="proj-card" data-cat="cloud" onclick="openProject('finops-platform');" 
-onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProject('finops-platform');}" role="link" tabindex="0">
-<div class="pcard-cat">Cloud Infrastructure</div><div class="pcard-title">FinOps Platform <span class="ip-tag">🚧 In Progress</span></div><p 
-class="pcard-desc">Cloud cost governance platform providing real-time spend visibility, budget management, reporting, 
-  resource optimization, and savings recommendations across multi-cloud environment.</p><div aria-label="Zoom architecture diagram" class="pcard-architecture-thumb" data-zoom-src="assets/underConstruction.png" data-zoom-title="FinOps Platform 🚧 In Progress" role="button" tabindex="0">
-<img alt="" src="assets/underConstruction.png"/>
-</div><div class="pcard-stack">
-<span class="stack-pill">Azure</span><span class="stack-pill">AWS</span><span class="stack-pill">Power BI</span><span class="stack-pill">Terraform</span><span class="stack-pill">FinOps</span>
-</div><div class="pcard-actions"><a class="btn btn-ghost" href="#project-finops-platform" onclick="event.stopPropagation();openProject('finops-platform');return false;" style="border-color:#3B82F6;color:#3B82F6;">Architecture</a>
-<a class="btn" href="https://github.com/mohamedkaba4/FinOpsPlatform" onclick="event.stopPropagation();" target="_blank">GitHub →</a>
 </div></div></div>
 <h3 class="proj-section-label">Platform Extensions</h3>
 <div class="proj-grid platform-extensions"><details class="proj-card extension-card" data-cat="homelab"><summary><div class="pcard-cat">Applications</div><div class="pcard-title">Sporting E-commerce App<span class="ip-tag">🟢 Production-ready</span></div><p class="extension-intro">Next.js storefront and admin applications backed by PostgreSQL and Prisma.</p><span class="extension-toggle"><span class="extension-show">View architecture +</span><span class="extension-hide">Close architecture −</span></span></summary><div class="extension-content"><p class="pcard-desc">An sporting goods e-commerce platform showcasing an enterprise-grade infrastructure and modern cloud architecture. Focuses on scalability, observability, containerized deployments, disaster recovery, 
@@ -1002,6 +1006,27 @@ class="pcard-desc">Cloud cost governance platform providing real-time spend visi
 </div>
 <div class="pcard-actions">
 <a class="btn btn-ghost" href="https://github.com/mohamedkaba4/VerySecure" onclick="event.stopPropagation();" style="border-color: #a855f7; color: #a855f7;" target="_blank">GitHub</a>
+</div>
+</div>
+</details>
+<details class="proj-card extension-card" data-cat="cloud">
+<summary>
+<div class="pcard-cat">Cloud Infrastructure</div>
+<div class="pcard-title">FinOps Platform<span class="ip-tag">🚧 In Progress</span></div>
+<p class="extension-intro">Cloud cost governance with spend visibility, budgets, and savings recommendations.</p>
+<span class="extension-toggle"><span class="extension-show">View architecture +</span><span class="extension-hide">Close architecture −</span></span>
+</summary>
+<div class="extension-content">
+<p class="pcard-desc">Cloud cost governance platform providing real-time spend visibility, budget management, reporting, resource optimization, and savings recommendations across multi-cloud environment.</p>
+<div aria-label="Zoom architecture diagram" class="pcard-architecture-thumb" data-zoom-src="assets/underConstruction.png" data-zoom-title="FinOps Platform 🚧 In Progress" role="button" tabindex="0">
+<img alt="" src="assets/underConstruction.png"/>
+</div>
+<div class="pcard-stack">
+<span class="stack-pill">Azure</span><span class="stack-pill">AWS</span><span class="stack-pill">Power BI</span><span class="stack-pill">Terraform</span><span class="stack-pill">FinOps</span>
+</div>
+<div class="pcard-actions">
+<a class="btn btn-ghost" href="#project-finops-platform" onclick="event.stopPropagation();openProject('finops-platform');return false;" style="border-color:#3B82F6;color:#3B82F6;">Architecture</a>
+<a class="btn" href="https://github.com/mohamedkaba4/FinOpsPlatform" onclick="event.stopPropagation();" target="_blank">GitHub →</a>
 </div>
 </div>
 </details>
